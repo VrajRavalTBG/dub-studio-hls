@@ -1,0 +1,8 @@
+{
+  "name": "dubbing-frontend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "dev": "vite --host 0.0.0.0", "build": "vite build", "preview": "vite preview" },
+  "dependencies": { "react": "^19.1.1", "react-dom": "^19.1.1", "hls.js": "^1.6.13" },
+  "devDependencies": { "@tailwindcss/vite": "^4.1.12", "tailwindcss": "^4.1.12", "vite": "^7.1.3" }
+}

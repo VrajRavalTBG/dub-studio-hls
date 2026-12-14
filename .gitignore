@@ -1,0 +1,10 @@
+node_modules/
+backend/.venv/
+.uv-cache/
+.uv-python/
+dist/
+.env
+backend/storage/uploads/*
+backend/storage/processed/*
+!backend/storage/uploads/.gitkeep
+!backend/storage/processed/.gitkeep
